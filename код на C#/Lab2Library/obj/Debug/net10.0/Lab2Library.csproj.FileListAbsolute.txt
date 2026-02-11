@@ -1,0 +1,12 @@
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/bin/Debug/net10.0/Lab2Library.deps.json
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/bin/Debug/net10.0/Lab2Library.dll
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/bin/Debug/net10.0/Lab2Library.pdb
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.AssemblyInfoInputs.cache
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.AssemblyInfo.cs
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.csproj.CoreCompileInputs.cache
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.sourcelink.json
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.dll
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/refint/Lab2Library.dll
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/Lab2Library.pdb
+/Users/elizavetarevun/Desktop/lab1.2/Lab2Library/obj/Debug/net10.0/ref/Lab2Library.dll
